@@ -21,7 +21,7 @@ class _HomePageState extends State<HomePage> {
           children: [
             Column(
               children: [
-                Container(height: 180, child: Image.asset("images/chat.png")),
+                SizedBox(height: 180, child: Image.asset("images/chat.png")),
                 Text(
                   "Text Me ",
                   style: TextStyle(
